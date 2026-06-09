@@ -142,17 +142,18 @@ Favorite Subject     : Cybersecurity 🔐
 
 ---
 
-<div align="center">
+<h3 align="center">⚡ Visitor Detected...</h3>
 
-```bash
-> Initializing Naresh.exe
+```yaml
+Name: Naresh K
+Status: Online 🟢
 
-[✓] Cybersecurity Mode Activated
-[✓] Python Environment Loaded
-[✓] Threat Hunting Enabled
-[✓] Learning Never Stops
+Cybersecurity Mode: Active
+Python Environment: Loaded
+Threat Hunting: Enabled
+Learning: Infinite
 
-Welcome, fellow explorer.
+Message: Welcome, fellow explorer.
 ```
 
 ### 🛡️ "Security is not a product, it's a process."
