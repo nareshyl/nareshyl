@@ -257,7 +257,7 @@ Replace YOUR_USERNAME
 ```html
 <p align="center">
 
-<img src="https://tryhackme-badges.s3.amazonaws.com/YOUR_USERNAME.png"/>
+<img src="https://tryhackme-badges.s3.amazonaws.com/Nareshk93.png"/>
 
 </p>
 ```
@@ -271,7 +271,7 @@ Replace YOUR_WAKATIME_USERNAME
 ```html
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/wakatime?username=@YOUR_WAKATIME_USERNAME&theme=tokyonight"/>
+<img src="https://github-readme-stats.vercel.app/api/wakatime?username=@nareshk&theme=tokyonight"/>
 
 </p>
 ```
@@ -285,7 +285,7 @@ Replace YOUR_SPOTIFY_USER_ID
 ```html
 <p align="center">
 
-<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_SPOTIFY_USER_ID&cover_image=true&theme=novatorem"/>
+<img src="https://open.spotify.com/user/31f64eqmoh7ujlj76hyxodsezguu&cover_image=true&theme=novatorem"/>
 
 </p>
 ```
