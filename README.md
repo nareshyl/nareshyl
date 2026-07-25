@@ -14,8 +14,6 @@
 
 ---
 
-
-
 # 💻 About Me
 
 ```python
@@ -68,7 +66,6 @@ class Naresh:
 # 🚀 Projects
 
 ## Mini Nmap Network Scanner
-
 - Python
 - Flask
 - Port Scanning
@@ -76,7 +73,6 @@ class Naresh:
 - REST API
 
 ## Malware Behaviour & Threat Intelligence Analyzer
-
 - IOC Extraction
 - Threat Intelligence APIs
 - YARA
@@ -87,8 +83,7 @@ class Naresh:
 # 💼 Experience
 
 ### Full Stack Development Intern
-**Aerovant Technologies**
-
+**[COMPANY NAME — see note below]**
 - Responsive Web Development
 - Python + MySQL
 - Git & GitHub
@@ -99,8 +94,8 @@ class Naresh:
 # 🏆 Certifications
 
 - Google Cloud Security Operations – Chronicle SOAR Developer
-- Cisco Networking Academy
-- Infosys Springboard
+- Cisco Networking Academy – Networking Basics
+- Infosys Springboard – Full Stack Development
 
 ---
 
@@ -125,30 +120,25 @@ class Naresh:
 
 ---
 
-
-
 # 🛡️ TryHackMe
-
-Replace `YOUR_USERNAME` if needed.
 
 <p align="center">
   <img src="https://tryhackme-badges.s3.amazonaws.com/Nareshyl.png" alt="TryHackMe Badge" />
 </p>
+
 ---
 
 # 📊 WakaTime
 
-Replace with your configured username.
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=@nareshk&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=nareshyl&theme=tokyonight&hide_border=true" />
 </p>
+
+> ⚠️ Needs a real WakaTime username/key, not your GitHub handle — configure at wakatime.com or delete this section.
 
 ---
 
 # 🎵 Spotify
-
-Replace with your Spotify UID after configuring spotify-github-profile.
 
 <p align="center">
   <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31f64eqmoh7ujlj76hyxodsezguu&cover_image=true&theme=novatorem&show_offline=true&background_color=0d1117&interchange=false&bar_color=53b14f&bar_color_cover=false" />
@@ -163,20 +153,14 @@ Replace with your Spotify UID after configuring spotify-github-profile.
 </p>
 
 ---
-<!-- GitHub Trophies -->
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nareshyl&theme=tokyonight&no-frame=true&column=4"/>
-</p>
 
-<!-- Metrics -->
+# 📇 Profile Summary
+
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nareshyl&theme=tokyonight"/>
 </p>
 
-<!-- Random Quote -->
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
-</p>
+---
 
 # 💬 Dev Quote
 
