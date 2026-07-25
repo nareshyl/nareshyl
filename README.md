@@ -125,15 +125,7 @@ class Naresh:
 
 ---
 
-# 🦈 Contribution Snake
 
-> Requires GitHub Actions workflow in `.github/workflows/snake.yml`
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/nareshyl/nareshyl/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
-</p>
-
----
 
 # 🛡️ TryHackMe
 
