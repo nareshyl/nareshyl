@@ -14,13 +14,7 @@
 
 ---
 
-# 🌌 Matrix
 
-<p align="center">
-<img src="https://media.giphy.com/media/3o7TKtnuHOHHUjR38Y/giphy.gif" width="100%">
-</p>
-
----
 
 # 💻 About Me
 
@@ -113,12 +107,12 @@ class Naresh:
 # 📊 GitHub Stats
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=nareshyl&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-<img height="170" src="https://streak-stats.demolab.com?user=nareshyl&theme=tokyonight&hide_border=true"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=nareshyl&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+  <img height="170" src="https://streak-stats.demolab.com?user=nareshyl&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nareshyl&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nareshyl&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
@@ -136,7 +130,7 @@ class Naresh:
 > Requires GitHub Actions workflow in `.github/workflows/snake.yml`
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/nareshyl/nareshyl/output/github-contribution-grid-snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/nareshyl/nareshyl/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
 </p>
 
 ---
@@ -146,9 +140,8 @@ class Naresh:
 Replace `YOUR_USERNAME` if needed.
 
 <p align="center">
-<img src="https://tryhackme-badges.s3.amazonaws.com/Nareshyl.png"/>
+  <img src="https://tryhackme-badges.s3.amazonaws.com/Nareshyl.png" alt="TryHackMe Badge" />
 </p>
-
 ---
 
 # 📊 WakaTime
@@ -156,7 +149,7 @@ Replace `YOUR_USERNAME` if needed.
 Replace with your configured username.
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/wakatime?username=@nareshk&theme=tokyonight&hide_border=true"/>
+  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=@nareshk&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -166,7 +159,7 @@ Replace with your configured username.
 Replace with your Spotify UID after configuring spotify-github-profile.
 
 <p align="center">
-<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31f64eqmoh7ujlj76hyxodsezguu&cover_image=true&theme=novatorem&show_offline=true&background_color=0d1117"/>
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31f64eqmoh7ujlj76hyxodsezguu&cover_image=true&theme=novatorem&show_offline=true&background_color=0d1117&interchange=false&bar_color=53b14f&bar_color_cover=false" />
 </p>
 
 ---
@@ -178,6 +171,20 @@ Replace with your Spotify UID after configuring spotify-github-profile.
 </p>
 
 ---
+<!-- GitHub Trophies -->
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=nareshyl&theme=tokyonight&no-frame=true&column=4"/>
+</p>
+
+<!-- Metrics -->
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nareshyl&theme=tokyonight"/>
+</p>
+
+<!-- Random Quote -->
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+</p>
 
 # 💬 Dev Quote
 
