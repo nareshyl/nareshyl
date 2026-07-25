@@ -257,7 +257,7 @@ Replace YOUR_USERNAME
 ```html
 <p align="center">
 
-<img src="https://tryhackme-badges.s3.amazonaws.com/Nareshk93.png"/>
+<img src="https://tryhackme.com/p/Nareshyl"/>
 
 </p>
 ```
