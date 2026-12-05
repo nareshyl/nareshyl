@@ -98,15 +98,6 @@ A malware analysis system combining **YARA rules** with **threat-intelligence wo
 
 ---
 
-### 🤖 AI Twin Detector
-
-A machine-learning project exploring **face recognition and AI-based identity similarity detection**.
-
-**Status:** 🚧 Currently in development
-
-**Tech:** `Python` `Machine Learning` `Computer Vision`
-
----
 
 ## 📚 What I'm Learning
 
